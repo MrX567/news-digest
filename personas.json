@@ -1,0 +1,23 @@
+{
+  "note": "Edit freely. companies: one entry per company, aliases separated by |. topics must come from the fixed list in pipeline.py.",
+  "personas": [
+    {
+      "id": "adtech_vp",
+      "name": "VP Strategy, ad-tech company",
+      "description": "Leads strategy at an ad-tech company that serves publishers and advertisers in India and the US. Watches ad spend, privacy and cookie rules, AI in search and ads, ad-tech deals and big-platform moves.",
+      "topics": ["Advertising and ad-tech", "Privacy and regulation", "AI and search", "Big tech platforms"],
+      "companies": ["Google|Alphabet|YouTube", "Microsoft|Bing", "Amazon Ads|Amazon", "The Trade Desk", "Taboola"],
+      "keywords": ["cookie", "programmatic", "ad spend", "digital advertising", "DPDP", "contextual"],
+      "regions": ["India", "US"]
+    },
+    {
+      "id": "fmcg_cfo",
+      "name": "CFO, Indian consumer goods company",
+      "description": "Runs finance at a large Indian consumer goods company. Watches demand, input costs, interest rates, tax and retail channel shifts.",
+      "topics": ["Markets and economy", "E-commerce and retail"],
+      "companies": ["Hindustan Unilever|HUL", "ITC", "Nestle India|Nestle", "Dabur", "Reliance Retail|Reliance"],
+      "keywords": ["inflation", "GST", "RBI", "rural demand", "commodity", "quick commerce"],
+      "regions": ["India"]
+    }
+  ]
+}
