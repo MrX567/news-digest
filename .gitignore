@@ -1,0 +1,7 @@
+# Raw article text stays on your laptop: the repo ships summaries and links, never full articles.
+articles.db
+articles.json
+.env
+.streamlit/secrets.toml
+__pycache__/
+.venv/

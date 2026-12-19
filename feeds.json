@@ -1,0 +1,69 @@
+{
+  "note": "15 portals for the ad-tech VP persona. Feed addresses are unverified until your first run: replace any feed the report lists as failed with another section feed from the same portal.",
+  "portals": [
+    {"portal": "The Economic Times", "group": "Indian business", "feeds": [
+      {"section": "Top stories", "url": "https://economictimes.indiatimes.com/rssfeedstopstories.cms"},
+      {"section": "Tech", "url": "https://economictimes.indiatimes.com/tech/rssfeeds/13357270.cms"},
+      {"section": "Industry", "url": "https://economictimes.indiatimes.com/industry/rssfeeds/13352306.cms"},
+      {"section": "Markets", "url": "https://economictimes.indiatimes.com/markets/rssfeeds/1977021501.cms"},
+      {"section": "Economy", "url": "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms"}
+    ]},
+    {"portal": "ET BrandEquity", "group": "Ad-tech and marketing trade", "feeds": [
+      {"section": "Top stories", "url": "https://brandequity.economictimes.indiatimes.com/rss/topstories"}
+    ]},
+    {"portal": "Mint", "group": "Indian business", "feeds": [
+      {"section": "Companies", "url": "https://www.livemint.com/rss/companies"},
+      {"section": "Technology", "url": "https://www.livemint.com/rss/technology"},
+      {"section": "News", "url": "https://www.livemint.com/rss/news"},
+      {"section": "Markets", "url": "https://www.livemint.com/rss/markets"}
+    ]},
+    {"portal": "Business Standard", "group": "Indian business", "feeds": [
+      {"section": "Latest", "url": "https://www.business-standard.com/rss/latest.rss"},
+      {"section": "Companies", "url": "https://www.business-standard.com/rss/companies-101.rss"},
+      {"section": "Technology", "url": "https://www.business-standard.com/rss/technology-108.rss"},
+      {"section": "Markets", "url": "https://www.business-standard.com/rss/markets-106.rss"},
+      {"section": "Economy", "url": "https://www.business-standard.com/rss/economy-102.rss"}
+    ]},
+    {"portal": "Financial Express", "group": "Indian business", "feeds": [
+      {"section": "Latest", "url": "https://www.financialexpress.com/feed/"},
+      {"section": "Business", "url": "https://www.financialexpress.com/business/feed/"}
+    ]},
+    {"portal": "The Hindu BusinessLine", "group": "Indian business", "feeds": [
+      {"section": "Latest", "url": "https://www.thehindubusinessline.com/feeder/default.rss"},
+      {"section": "Companies", "url": "https://www.thehindubusinessline.com/companies/feeder/default.rss"},
+      {"section": "Info-tech", "url": "https://www.thehindubusinessline.com/info-tech/feeder/default.rss"},
+      {"section": "Markets", "url": "https://www.thehindubusinessline.com/markets/feeder/default.rss"},
+      {"section": "Economy", "url": "https://www.thehindubusinessline.com/economy/feeder/default.rss"}
+    ]},
+    {"portal": "Inc42", "group": "Indian business", "feeds": [
+      {"section": "All", "url": "https://inc42.com/feed/"}
+    ]},
+    {"portal": "BBC News", "group": "Global business and tech", "feeds": [
+      {"section": "Business", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
+      {"section": "Technology", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"}
+    ]},
+    {"portal": "CNBC", "group": "Global business and tech", "feeds": [
+      {"section": "Top news", "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html"},
+      {"section": "Business", "url": "https://www.cnbc.com/id/10001147/device/rss/rss.html"},
+      {"section": "Technology", "url": "https://www.cnbc.com/id/19854910/device/rss/rss.html"}
+    ]},
+    {"portal": "TechCrunch", "group": "Global business and tech", "feeds": [
+      {"section": "All", "url": "https://techcrunch.com/feed/"}
+    ]},
+    {"portal": "The Verge", "group": "Global business and tech", "feeds": [
+      {"section": "All", "url": "https://www.theverge.com/rss/index.xml"}
+    ]},
+    {"portal": "AdExchanger", "group": "Ad-tech and marketing trade", "feeds": [
+      {"section": "All", "url": "https://www.adexchanger.com/feed/"}
+    ]},
+    {"portal": "Digiday", "group": "Ad-tech and marketing trade", "feeds": [
+      {"section": "All", "url": "https://digiday.com/feed/"}
+    ]},
+    {"portal": "Adweek", "group": "Ad-tech and marketing trade", "feeds": [
+      {"section": "All", "url": "https://www.adweek.com/feed/"}
+    ]},
+    {"portal": "Search Engine Journal", "group": "Ad-tech and marketing trade", "feeds": [
+      {"section": "All", "url": "https://www.searchenginejournal.com/feed/"}
+    ]}
+  ]
+}

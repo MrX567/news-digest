@@ -1,0 +1,4 @@
+feedparser>=6.0
+requests>=2.31
+trafilatura>=1.12
+streamlit>=1.40
